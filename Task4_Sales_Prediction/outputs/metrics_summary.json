@@ -1,0 +1,180 @@
+{
+  "data_audit": {
+    "raw_rows": 200,
+    "clean_rows": 200,
+    "null_counts": {
+      "TV": 0,
+      "Radio": 0,
+      "Newspaper": 0,
+      "Sales": 0
+    },
+    "duplicates": 0,
+    "iqr_outliers": {
+      "TV": 0,
+      "Radio": 0,
+      "Newspaper": 2,
+      "Sales": 0
+    },
+    "summary_stats": {
+      "TV": {
+        "count": 200.0,
+        "mean": 147.042,
+        "std": 85.854,
+        "min": 0.7,
+        "25%": 74.375,
+        "50%": 149.75,
+        "75%": 218.825,
+        "max": 296.4
+      },
+      "Radio": {
+        "count": 200.0,
+        "mean": 23.264,
+        "std": 14.847,
+        "min": 0.0,
+        "25%": 9.975,
+        "50%": 22.9,
+        "75%": 36.525,
+        "max": 49.6
+      },
+      "Newspaper": {
+        "count": 200.0,
+        "mean": 30.554,
+        "std": 21.779,
+        "min": 0.3,
+        "25%": 12.75,
+        "50%": 25.75,
+        "75%": 45.1,
+        "max": 114.0
+      },
+      "Sales": {
+        "count": 200.0,
+        "mean": 14.022,
+        "std": 5.217,
+        "min": 1.6,
+        "25%": 10.375,
+        "50%": 12.9,
+        "75%": 17.4,
+        "max": 27.0
+      }
+    }
+  },
+  "pearson_correlations_with_sales": {
+    "TV": {
+      "pearson_r": 0.7822,
+      "p_value": 1.4673897001946247e-42
+    },
+    "Radio": {
+      "pearson_r": 0.5762,
+      "p_value": 4.354966001766751e-19
+    },
+    "Newspaper": {
+      "pearson_r": 0.2283,
+      "p_value": 0.0011481958688881976
+    }
+  },
+  "evaluation": {
+    "split_sizes": {
+      "train": 120,
+      "val": 40,
+      "test": 40
+    },
+    "model_comparison": [
+      {
+        "model": "Polynomial Regression (deg=2 + Ridge)",
+        "train_r2": 0.9864,
+        "val_r2": 0.9799,
+        "val_rmse": 0.6088,
+        "val_mae": 0.4742,
+        "cv_mean_r2": 0.978,
+        "cv_mean_rmse": 0.6724
+      },
+      {
+        "model": "Gradient Boosting",
+        "train_r2": 0.9988,
+        "val_r2": 0.979,
+        "val_rmse": 0.6229,
+        "val_mae": 0.4624,
+        "cv_mean_r2": 0.9717,
+        "cv_mean_rmse": 0.8058
+      },
+      {
+        "model": "Random Forest",
+        "train_r2": 0.9927,
+        "val_r2": 0.9778,
+        "val_rmse": 0.6405,
+        "val_mae": 0.4714,
+        "cv_mean_r2": 0.9627,
+        "cv_mean_rmse": 0.9393
+      },
+      {
+        "model": "Lasso Regression (CV)",
+        "train_r2": 0.911,
+        "val_r2": 0.814,
+        "val_rmse": 1.8524,
+        "val_mae": 1.3949,
+        "cv_mean_r2": 0.8715,
+        "cv_mean_rmse": 1.6727
+      },
+      {
+        "model": "Linear Regression",
+        "train_r2": 0.9117,
+        "val_r2": 0.8088,
+        "val_rmse": 1.8779,
+        "val_mae": 1.4253,
+        "cv_mean_r2": 0.8703,
+        "cv_mean_rmse": 1.6758
+      },
+      {
+        "model": "Ridge Regression (CV)",
+        "train_r2": 0.9117,
+        "val_r2": 0.8097,
+        "val_rmse": 1.8737,
+        "val_mae": 1.4212,
+        "cv_mean_r2": 0.8702,
+        "cv_mean_rmse": 1.677
+      },
+      {
+        "model": "Baseline (Mean)",
+        "train_r2": 0.0,
+        "val_r2": -0.0969,
+        "val_rmse": 4.4982,
+        "val_mae": 3.8779,
+        "cv_mean_r2": -0.0991,
+        "cv_mean_rmse": 5.1503
+      }
+    ],
+    "selected_model": "Polynomial Regression (deg=2 + Ridge)",
+    "test_metrics": {
+      "rmse": 0.6353,
+      "mae": 0.5196,
+      "r2": 0.9872,
+      "rmse_95ci": [
+        0.4927,
+        0.7752
+      ],
+      "r2_95ci": [
+        0.9767,
+        0.9929
+      ]
+    },
+    "standardized_coefficients": {
+      "linear_standardized_coef": {
+        "TV": 3.7642,
+        "Radio": 2.7923,
+        "Newspaper": 0.056
+      },
+      "lasso_standardized_coef": {
+        "TV": 3.7076,
+        "Radio": 2.7525,
+        "Newspaper": 0.013
+      }
+    },
+    "baseline_median_sales_k": 14.727,
+    "simulated_20k_lift_k_units": {
+      "+$20k TV only": 0.819,
+      "+$20k Radio only": 3.906,
+      "+$20k Newspaper only": 0.085,
+      "+$10k TV & +$10k Radio": 2.472
+    }
+  }
+}

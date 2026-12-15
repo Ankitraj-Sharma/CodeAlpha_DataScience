@@ -1,0 +1,122 @@
+{
+  "data_audit": {
+    "area_dataset": {
+      "raw_rows": 768,
+      "blank_rows_dropped": 28,
+      "clean_rows": 740,
+      "nulls_after_clean": {
+        "Region": 0,
+        "Date": 0,
+        "Frequency": 0,
+        "Unemployment_Rate": 0,
+        "Employed": 0,
+        "LPR": 0,
+        "Area": 0,
+        "YearMonth": 0,
+        "Month": 0,
+        "MonthName": 0,
+        "Covid_Phase": 0
+      },
+      "date_range": [
+        "2019-05-31",
+        "2020-06-30"
+      ],
+      "unique_states": 28,
+      "area_counts": {
+        "Urban": 381,
+        "Rural": 359
+      }
+    },
+    "macro_dataset": {
+      "raw_rows": 267,
+      "clean_rows": 267,
+      "nulls_after_clean": {
+        "State": 0,
+        "Date": 0,
+        "Frequency": 0,
+        "Unemployment_Rate": 0,
+        "Employed": 0,
+        "LPR": 0,
+        "Macro_Region": 0,
+        "longitude": 0,
+        "latitude": 0,
+        "Covid_Phase": 0
+      },
+      "date_range": [
+        "2020-01-31",
+        "2020-10-31"
+      ],
+      "unique_states": 27,
+      "macro_region_counts": {
+        "North": 79,
+        "South": 60,
+        "West": 50,
+        "East": 40,
+        "Northeast": 38
+      }
+    }
+  },
+  "findings": {
+    "pre_covid_mean_unemployment_pct": 9.51,
+    "lockdown_peak_mean_unemployment_pct": 24.26,
+    "mannwhitney_covid_p_value": 7.43669189575369e-21,
+    "urban_mean_pct": 13.17,
+    "rural_mean_pct": 10.32,
+    "mannwhitney_urban_rural_p_value": 8.496904115109218e-07,
+    "urban_pre_covid_mean_pct": 10.84,
+    "urban_may_2020_peak_pct": 28.4,
+    "rural_pre_covid_mean_pct": 8.09,
+    "rural_apr_2020_peak_pct": 21.75,
+    "lpr_pre_covid_mean_pct": 43.89,
+    "lpr_lockdown_mean_pct": 36.82,
+    "macro_region_by_phase": {
+      "Pre-Lockdown (Jan-Mar)": {
+        "East": 8.66,
+        "North": 15.1,
+        "Northeast": 13.53,
+        "South": 4.56,
+        "West": 5.83
+      },
+      "Lockdown Shock (Apr-Jun)": {
+        "East": 26.56,
+        "North": 18.5,
+        "Northeast": 12.83,
+        "South": 22.72,
+        "West": 12.87
+      },
+      "Recovery (Jul-Oct)": {
+        "East": 8.38,
+        "North": 14.6,
+        "Northeast": 7.93,
+        "South": 5.67,
+        "West": 6.57
+      }
+    },
+    "top5_highest_avg_unemployment_states_2020": {
+      "Haryana": 27.48,
+      "Tripura": 25.06,
+      "Jharkhand": 19.54,
+      "Bihar": 19.47,
+      "Delhi": 18.41
+    },
+    "top5_largest_lockdown_spike_states_pp": {
+      "Puducherry": 44.91,
+      "Jharkhand": 32.19,
+      "Tamil Nadu": 28.38,
+      "Bihar": 24.7,
+      "Karnataka": 16.11
+    },
+    "monthly_national_mean_2020": {
+      "2020-01-31": 9.2,
+      "2020-02-29": 9.27,
+      "2020-03-31": 10.78,
+      "2020-04-30": 22.24,
+      "2020-05-31": 23.24,
+      "2020-06-30": 10.91,
+      "2020-07-31": 9.83,
+      "2020-08-31": 10.31,
+      "2020-09-30": 8.71,
+      "2020-10-31": 8.03
+    }
+  }
+}

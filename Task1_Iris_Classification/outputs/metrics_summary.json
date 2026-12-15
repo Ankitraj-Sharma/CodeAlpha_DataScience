@@ -1,0 +1,104 @@
+{
+  "data_audit": {
+    "raw_rows": 150,
+    "clean_rows": 147,
+    "null_counts": {
+      "Id": 0,
+      "SepalLengthCm": 0,
+      "SepalWidthCm": 0,
+      "PetalLengthCm": 0,
+      "PetalWidthCm": 0,
+      "Species": 0
+    },
+    "duplicates_removed": 3,
+    "invalid_rows_removed": 0,
+    "class_distribution": {
+      "Iris-versicolor": 50,
+      "Iris-virginica": 49,
+      "Iris-setosa": 48
+    }
+  },
+  "evaluation": {
+    "split_sizes": {
+      "train": 87,
+      "val": 30,
+      "test": 30
+    },
+    "model_comparison": [
+      {
+        "model": "Support Vector Machine (RBF)",
+        "train_accuracy": 0.9655,
+        "val_accuracy": 1.0,
+        "val_macro_f1": 1.0,
+        "cv_mean_accuracy": 0.9659,
+        "cv_std_accuracy": 0.0417
+      },
+      {
+        "model": "Logistic Regression",
+        "train_accuracy": 0.9425,
+        "val_accuracy": 1.0,
+        "val_macro_f1": 1.0,
+        "cv_mean_accuracy": 0.9572,
+        "cv_std_accuracy": 0.0381
+      },
+      {
+        "model": "Decision Tree (max_depth=3)",
+        "train_accuracy": 0.977,
+        "val_accuracy": 1.0,
+        "val_macro_f1": 1.0,
+        "cv_mean_accuracy": 0.9489,
+        "cv_std_accuracy": 0.0319
+      },
+      {
+        "model": "K-Nearest Neighbors (k=5)",
+        "train_accuracy": 0.9655,
+        "val_accuracy": 1.0,
+        "val_macro_f1": 1.0,
+        "cv_mean_accuracy": 0.9482,
+        "cv_std_accuracy": 0.0508
+      },
+      {
+        "model": "Random Forest",
+        "train_accuracy": 1.0,
+        "val_accuracy": 0.9667,
+        "val_macro_f1": 0.9666,
+        "cv_mean_accuracy": 0.9572,
+        "cv_std_accuracy": 0.0275
+      },
+      {
+        "model": "Gradient Boosting",
+        "train_accuracy": 1.0,
+        "val_accuracy": 0.9333,
+        "val_macro_f1": 0.9327,
+        "cv_mean_accuracy": 0.9576,
+        "cv_std_accuracy": 0.0264
+      },
+      {
+        "model": "Baseline (Most Frequent)",
+        "train_accuracy": 0.3448,
+        "val_accuracy": 0.3333,
+        "val_macro_f1": 0.1667,
+        "cv_mean_accuracy": 0.342,
+        "cv_std_accuracy": 0.0071
+      }
+    ],
+    "selected_model": "Support Vector Machine (RBF)",
+    "test_metrics": {
+      "accuracy": 0.9667,
+      "accuracy_95ci": [
+        0.9,
+        1.0
+      ],
+      "macro_f1": 0.9666,
+      "macro_precision": 0.9697,
+      "macro_recall": 0.9667
+    },
+    "feature_importances_rf": {
+      "SepalLengthCm": 0.1222,
+      "SepalWidthCm": 0.0168,
+      "PetalLengthCm": 0.4733,
+      "PetalWidthCm": 0.3877
+    },
+    "classification_report": "              precision    recall  f1-score   support\n\n      setosa       1.00      1.00      1.00        10\n  versicolor       1.00      0.90      0.95        10\n   virginica       0.91      1.00      0.95        10\n\n    accuracy                           0.97        30\n   macro avg       0.97      0.97      0.97        30\nweighted avg       0.97      0.97      0.97        30\n"
+  }
+}
