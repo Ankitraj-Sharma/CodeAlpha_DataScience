@@ -1,0 +1,22 @@
+[
+  {
+    "file": "d:\\codealpha\\videos\\Task1_Iris_Classification.mp4",
+    "duration_sec": 103.2,
+    "size_mb": 2.32
+  },
+  {
+    "file": "d:\\codealpha\\videos\\Task2_Unemployment_Analysis.mp4",
+    "duration_sec": 105.0,
+    "size_mb": 2.55
+  },
+  {
+    "file": "d:\\codealpha\\videos\\Task3_Car_Price_Prediction.mp4",
+    "duration_sec": 100.9,
+    "size_mb": 2.32
+  },
+  {
+    "file": "d:\\codealpha\\videos\\Task4_Sales_Prediction.mp4",
+    "duration_sec": 98.2,
+    "size_mb": 2.33
+  }
+]
